@@ -2,16 +2,12 @@
 module.exports = {
   content: [
     // Page
-    "./src/components/pages/Home/**/*.{js,jsx,ts,tsx}",
-    "./src/components/pages/Booking/**/*.{js,jsx,ts,tsx}",
+    "./src/pages/***/**/*.{js,jsx,ts,tsx}",
 
     // Items
-    "./src/components/Home/HeroSection.{js,jsx,ts,tsx}",
-    "./src/components/items/**/*.{js,jsx,ts,tsx}",
+    "./src/components/*.{js,jsx,ts,tsx}",
     // Layouts
-    "./src/components/Header.{js,jsx,ts,tsx}",
-    "./src/components/HeaderJustLogo.{js,jsx,ts,tsx}",
-    "./src/components/Footer.{js,jsx,ts,tsx}",
+    "./src/components/layouts/*.{js,jsx,ts,tsx}",
   ],
   theme: {
     extend: {

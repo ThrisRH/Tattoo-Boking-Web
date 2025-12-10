@@ -1,0 +1,38 @@
+{
+  "files": {
+    "main.css": "/static/css/main.10809080.css",
+    "main.js": "/static/js/main.fd458fd0.js",
+    "static/media/Neki.png": "/static/media/Neki.bb645b93a04c398c17f1.png",
+    "static/media/priceImage.png": "/static/media/priceImage.ca5ec960b670c97a3eb2.png",
+    "static/media/feed2.png": "/static/media/feed2.f715b90811e02b7d2ace.png",
+    "static/media/feed3.png": "/static/media/feed3.8059493de8723b6a5ae9.png",
+    "static/media/about5.png": "/static/media/about5.d4e851d26cbe17fbda0b.png",
+    "static/media/feed1.png": "/static/media/feed1.230014fea8a40b81d770.png",
+    "static/media/about3.png": "/static/media/about3.547f9d781247d7aec95a.png",
+    "static/media/about2.png": "/static/media/about2.b27486f50581b8012477.png",
+    "static/media/about1.png": "/static/media/about1.2c5e2a082adfe4e73a8c.png",
+    "static/media/about6.png": "/static/media/about6.f44fcb1cbbd5c9a6f41a.png",
+    "static/media/featured2.png": "/static/media/featured2.0e1b0453c1f66a79fe52.png",
+    "static/media/featured6.png": "/static/media/featured6.760929d60a89e99946e2.png",
+    "static/media/background.png": "/static/media/background.72ea2d7853adb873002a.png",
+    "static/media/featured1.png": "/static/media/featured1.5c2685525cffc56841dd.png",
+    "static/media/featured3.png": "/static/media/featured3.54ce58357426b9686030.png",
+    "static/media/about4.png": "/static/media/about4.23ea7d20e9751a3baa6d.png",
+    "static/media/featured5.png": "/static/media/featured5.3b6034c44908038358be.png",
+    "static/media/featured4.png": "/static/media/featured4.9d69e0fdf0105bf7ac69.png",
+    "static/media/map.png": "/static/media/map.5a72306f226288cdcbf1.png",
+    "static/media/contentbg.png": "/static/media/contentbg.80a25a9c6db7a1f41553.png",
+    "static/media/pageFB.png": "/static/media/pageFB.a8b9119bdc6d00ce243a.png",
+    "static/media/slick.svg": "/static/media/slick.2630a3e3eab21c607e21.svg",
+    "static/media/slick.eot": "/static/media/slick.a4e97f5a2a64f0ab1323.eot",
+    "static/media/slick.ttf": "/static/media/slick.c94f7671dcc99dce43e2.ttf",
+    "static/media/slick.woff": "/static/media/slick.295183786cd8a1389865.woff",
+    "index.html": "/index.html",
+    "main.10809080.css.map": "/static/css/main.10809080.css.map",
+    "main.fd458fd0.js.map": "/static/js/main.fd458fd0.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.10809080.css",
+    "static/js/main.fd458fd0.js"
+  ]
+}
