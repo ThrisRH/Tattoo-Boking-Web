@@ -1,58 +1,95 @@
-@import url('https://fonts.googleapis.com/css2?family=Trade+Winds&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Ribeye&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Trade+Winds&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Ribeye&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
+@import "./loader.css";
+@import "./pageTransition.css";
 @tailwind base;
 @tailwind utilities;
 
-*{
-    color: white;
-    font-family: "Open Sans", sans-serif;
+@font-face {
+  font-family: "Agbalumo";
+  src: url("/font/Agbalumo-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
 }
 
-span{
-    font-weight: bold;
+@font-face {
+  font-family: "Barlow";
+  src: url("/font/Barlow/Barlow-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
 }
 
-.logo{
-    font-family: "Trade Winds", system-ui;
-    text-shadow: 0px 4px 5px #1c1c1c;
-}
-.title p, .title span{
-    font-family: "Ribeye", serif;
+* {
+  color: white;
+  font-family: "Barlow";
 }
 
-.Mainlayout{
-    background: rgb(3,3,3);
-    background: linear-gradient(301deg, rgba(3,3,3,1) 1%, rgba(19,17,23,1) 82%, rgba(46,49,55,1) 100%);
+span {
+  font-weight: bold;
 }
 
-.Mainlayout .container .title h1{
-    font-family: "Playfair Display", serif;
-}
-.section-title{
-    font-family: "Playfair Display", serif;
+.logo {
+  font-family: "Trade Winds", system-ui;
+  text-shadow: 0px 4px 5px #1c1c1c;
 }
 
-.right-card ul li{
-    font-family: "Roboto", sans-serif;
+/* .title p,
+.title span {
+  font-family: "Agbalumo";
+} */
 
+.Mainlayout {
+  background-image: url("http://localhost:3000/img/background.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover; /* cho ảnh vừa full màn hình */
+  background-attachment: fixed;
+
+  background-color: rgba(0, 0, 0, 0.7);
+  background-blend-mode: darken;
+
+  /* background: #101010; */
+  /* background: linear-gradient(301deg, rgba(3, 3, 3, 1) 1%, rgba(19, 17, 23, 1) 82%, rgba(46, 49, 55, 1) 100%); */
+}
+
+.Mainlayout .container .title h1 {
+  font-family: "Agbalumo", serif;
+}
+
+.section-title {
+  font-family: "Agbalumo", serif;
+}
+
+.right-card ul li {
+  font-family: "Roboto", sans-serif;
 }
 
 .is-Sticky {
-    padding: 12px 0px;
-    position: fixed;
-    top: 0;
-    left: 01;
-    background-color: #1c1c1c;
-    z-index: 100;
-    height: auto;
-    box-shadow: 10px 2px 6px #1c1c1c;
-    transition: all 200ms ease-in-out;
+  padding: 12px 0px;
+  position: fixed;
+  top: 0;
+  left: 01;
+  background-color: #1c1c1c;
+  z-index: 100;
+  height: auto;
+  box-shadow: 10px 2px 6px #1c1c1c;
+  transition: all 200ms ease-in-out;
 }
 
-.active{
-    color: #FEAE3F;
+.active h4 {
+  color: #feae3f;
 }
 
+/* .fade-bottom {
+  position: relative;
+  mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
+} */
+
+.dot {
+  border-bottom: dotted #fff 1px;
+  height: 18px;
+}

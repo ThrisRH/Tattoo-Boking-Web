@@ -1,11 +1,9 @@
-import ICandText from "../../components/icon-text";
-import pageFB from "../../image/pageFB.png";
-
-// Icons
-import Marker from "../../svg/marker";
-import Phone from "../../svg/phone";
-import Fb from "../../svg/fb";
-import Ig from "../../svg/ig";
+import ICandText from "../../../components/icon-text";
+import pageFB from "../../../image/pageFB.png";
+import Marker from "../../../svg/marker";
+import Phone from "../../../svg/phone"
+import Fb from "../../../svg/fb"
+import Ig from "../../../svg/ig"
 
 const ContactBox = () => {
   return (

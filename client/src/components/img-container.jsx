@@ -6,34 +6,24 @@ const ImgContainer = (props) => {
   return (
     <>
       {/* Nếu responsive từ md trở lên thì hiển thị card này */}
-      <div
-        className="relative left-card w-[460px] hidden sm:block sm:max-w-[280px] sm:min-h-[280px] lg:max-w-[480px] lg:min-h-[460px]"
-        style={{
-          backgroundImage: `url(${contentbg})`,
-          backgroundSize: "contain",
-          backgroundPosition: "center",
-          backgroundRepeat: "no-repeat",
-        }}
-      >
-        <img
-          src={props.Art1}
-          alt="art1"
-          className="absolute sm:max-w-[165px] sm:min-h-[165px] lg:max-w-[285px] lg:max-h-[285px]"
-        />
-        <img
-          src={props.Art2}
-          alt="art2"
-          className="absolute sm:max-w-[165px] sm:min-h-[165px] lg:max-w-[285px] lg:max-h-[285px] bottom-0 right-0"
-        />
-      </div>
+      <div className="grid grid-cols-4 w-[383px] gap-3">
+        <div className="col-span-4 h-[320px] w-full">
+          <img
+            className="object-none w-full h-full"
+            src={props.Art2}
+            alt="Large"
+          />
+        </div>
 
-      {/* Nếu responsive dưới md thì dùng card này */}
-      <div className="relative block sm:hidden left-card w-[full]">
-        <img
-          src={props.Art2}
-          alt="art2"
-          className="w-full h-[148px] object-contain rounded-xl"
-        />
+        {/* 4 ảnh nhỏ */}
+        {[props.Art2, props.Art1, props.Art1, props.Art1].map((img, i) => (
+          <img
+            key={i}
+            className="w-full object-cover"
+            src={img}
+            alt={`Small ${i}`}
+          />
+        ))}
       </div>
     </>
   );

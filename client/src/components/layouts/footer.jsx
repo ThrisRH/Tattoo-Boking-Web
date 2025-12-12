@@ -8,8 +8,8 @@ import map from "../../image/map.png";
 
 const Footer = () => {
   return (
-    <div className="max-w-[1800px] container flex w-full bg-[#FEAE3F] px-0 xl:px-12 py-6 justify-center">
-      <div className="items-container w-[90%] 2xl:w-3/4 flex flex-col sm:flex-row gap-8 justify-between">
+    <div className="container flex flex-1 w-full bg-[#FEAE3F] px-0 xl:px-12 py-6 justify-center">
+      <div className="items-container w-[90%] max-w-[1240px] 2xl:w-3/4 flex flex-col sm:flex-row gap-8 justify-between">
         <div className="contact w-full sm:w-auto flex-col">
           <div className="flex flex-col gap-2">
             <p className="font-bold text-base lg:text-2xl">Liên hệ</p>

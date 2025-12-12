@@ -5,7 +5,7 @@ const SvgComponent = (props) => (
     width="24px"
     height="24px"
     fill="none"
-    viewBox="0 0 24 24" // Giữ nguyên viewBox gốc
+    viewBox="0 0 24 24"
     {...props}
   >
     <path

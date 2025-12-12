@@ -1,0 +1,140 @@
+@font-face {
+  font-family: "Barlow";
+  src: url("/font/Barlow/Barlow-Thin.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Barlow";
+  src: url("/font/Barlow/Barlow-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Barlow";
+  src: url("/font/Barlow/Barlow-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Barlow";
+  src: url("/font/Barlow/Barlow-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Barlow";
+  src: url("/font/Barlow/Barlow-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Barlow";
+  src: url("/font/Barlow/Barlow-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Barlow";
+  src: url("/font/Barlow/Barlow-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+}
+
+/* Lora */
+@font-face {
+  font-family: "Lora";
+  src: url("/font/Lora/Lora-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Lora";
+  src: url("/font/Lora/Lora-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Lora";
+  src: url("/font/Lora/Lora-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Lora";
+  src: url("/font/Lora/Lora-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+.h0 {
+  font-family: "Lora", sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 32px;
+}
+
+h1 {
+  font-family: "Lora", sans-serif;
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 34px;
+}
+
+h2 {
+  font-family: "Lora", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 24px;
+}
+
+h3 {
+  font-family: "Lora", sans-serif;
+  font-size: 1.25rem;
+  font-weight: 400;
+  line-height: 24px;
+}
+
+h4 {
+  font-family: "Lora", sans-serif;
+  font-size: 1.125rem;
+  font-weight: 400;
+  line-height: 24px;
+}
+
+.body1 {
+  font-family: "Barlow", sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 24px;
+}
+
+.body2 {
+  font-family: "Barlow", sans-serif;
+  font-size: 1rem;
+  font-weight: 300;
+  line-height: 24px;
+}
+
+.body3 {
+  font-family: "Barlow", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 300;
+  line-height: 24px;
+}
+
+.body4 {
+  font-family: "Barlow", sans-serif;
+  font-size: 10px;
+  font-weight: 300;
+  line-height: 24px;
+}

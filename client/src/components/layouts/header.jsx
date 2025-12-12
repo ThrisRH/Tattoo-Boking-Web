@@ -1,8 +1,54 @@
-import React, { useEffect } from "react";
+import React, { useEffect, useState } from "react";
 import More from "../../svg/more";
 import { Link } from "react-router-dom";
 
+const HEADER_TAB = [
+  {
+    name: "TRANG CHỦ",
+    route: "Header",
+  },
+  {
+    name: "DỊCH VỤ",
+    route: "about",
+  },
+  {
+    name: "NGHỆ SĨ",
+    route: "products",
+  },
+  {
+    name: "TÁC PHẨM",
+    route: "artist",
+  },
+  {
+    name: "BẢNG GIÁ",
+    route: "price",
+  },
+  {
+    name: "CAM KẾT",
+    route: "feedback",
+  },
+];
+
 const Header = ({ activeSection, onNavigate }) => {
+  const [lang, setLang] = useState(() => {
+    try {
+      return localStorage.getItem("lang") || "vi";
+    } catch (e) {
+      return "vi";
+    }
+  });
+
+  useEffect(() => {
+    try {
+      localStorage.setItem("lang", lang);
+    } catch (e) {
+      // ignore storage errors
+    }
+  }, [lang]);
+
+  const handleLangChange = (e) => {
+    setLang(e.target.value);
+  };
   // Bắt sự kiện khi người dùng scroll sẽ gọi đến function isSticky
   useEffect(() => {
     window.addEventListener("scroll", isSticky);
@@ -31,60 +77,33 @@ const Header = ({ activeSection, onNavigate }) => {
           Neki's Tattoo
         </a>
         <div className="navbar md:w-2/4 lg:w-3/4 pl-6 md:flex justify-end hidden">
-          <ul className="navbar-list flex flex-wrap gap-6 text-[14px] justify-center font-bold">
-            <li
-              className={`${activeSection === "Header" ? "active" : ""
+          <ul className="navbar-list flex items-center gap-6 text-[14px] justify-center font-bold">
+            {HEADER_TAB.map((tab, index) => (
+              <li
+                className={`${
+                  activeSection === tab.route ? "active" : ""
                 } cursor-pointer`}
-              onClick={() => onNavigate("Header")}
-            >
-              Trang chủ
-            </li>
+                onClick={() => onNavigate(tab.route)}
+              >
+                <h4>{tab.name}</h4>
+              </li>
+            ))}
 
-            <li className="">
-              <Link
-                to="#"
-                onClick={() => onNavigate("about")}
-                className={activeSection === "about" ? "active" : ""}
+            {/* Language selector as nav item */}
+            <li className="flex items-center">
+              <label htmlFor="lang-select" className="sr-only">
+                Language
+              </label>
+              <select
+                id="lang-select"
+                value={lang}
+                onChange={handleLangChange}
+                className="bg-transparent text-[14px] font-bold text-white appearance-none px-1 py-0"
+                aria-label="Select language"
               >
-                Về Neki's Tattoo
-              </Link>
-            </li>
-
-            <li className="">
-              <Link
-                to="#"
-                onClick={() => onNavigate("products")} // => scrollToSection("products")
-                className={activeSection === "products" ? "active" : ""}
-              >
-                Tác phẩm
-              </Link>
-            </li>
-            <li className="">
-              <Link
-                to="#"
-                onClick={() => onNavigate("artist")}
-                className={activeSection === "artist" ? "active" : ""}
-              >
-                Thợ xăm
-              </Link>
-            </li>
-            <li className="">
-              <Link
-                to="#"
-                onClick={() => onNavigate("price")}
-                className={activeSection === "price" ? "active" : ""}
-              >
-                Bảng giá
-              </Link>
-            </li>
-            <li className="">
-              <Link
-                to="#"
-                onClick={() => onNavigate("feedback")}
-                className={activeSection === "feedback" ? "active" : ""}
-              >
-                Feedback
-              </Link>
+                <option value="vi">VI</option>
+                <option value="en">EN</option>
+              </select>
             </li>
           </ul>
         </div>
